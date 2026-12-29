@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            background-color: #eaf2f8;
+            font-family: Arial, sans-serif;
+            color: #183153;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px auto;
+            padding: 15px;
+            border: 2px solid #183153;
+            border-radius: 12px;
+            background-color: white;
+        }
+
+        h2 {
+            background-color: #102f53;
+            color: white;
+            padding: 12px;
+            border-radius: 8px;
+        }
+
+        .form-box {
+            width: 70%;
+            margin: auto;
+            padding: 15px;
+            border: 2px solid #d5e1ed;
+            border-radius: 10px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        input, select, textarea {
+            width: 95%;
+            padding: 8px;
+            margin: 5px;
+            border: 1px solid #9aafc3;
+            border-radius: 5px;
+        }
+
+        input[type="radio"] {
+            width: auto;
+        }
+
+        input[type="file"] {
+            width: 95%;
+        }
+
+        button {
+            background-color: #2874c7;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button[type="reset"] {
+            background-color: #667788;
+        }
+
+        button:hover {
+            background-color: #123c65;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Student Registration Form</h2>
+
+        <p>Complete the form below to register for your chosen programme.</p>
+
+        <div class="form-box">
+
+            <h2>Student Registration</h2>
+
+            <form>
+
+                <label>Student Name:</label>
+                <input type="text" placeholder="Enter your full name" required>
+
+                <br>
+
+                <label>Email Address:</label>
+                <input type="email" placeholder="name@example.com" required>
+
+                <br>
+
+                <label>Mobile Number:</label>
+                <input type="tel" placeholder="Enter mobile number">
+
+                <br>
+
+                <label>Date of Birth:</label>
+                <input type="date">
+
+                <br>
+
+                <label>Gender:</label>
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+                <input type="radio" name="gender"> Other
+
+                <br><br>
+
+                <label>Course:</label>
+                <select>
+                    <option>Select a course</option>
+                    <option>B.Tech</option>
+                    <option>BCA</option>
+                    <option>BBA</option>
+                    <option>MCA</option>
+                </select>
+
+                <br>
+
+                <label>Address:</label>
+                <textarea rows="3" placeholder="Enter your complete address"></textarea>
+
+                <br>
+
+                <label>Upload Photograph:</label>
+                <input type="file" accept="image/*">
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
