@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Online Book Store</title>
+
+    <style>
+
+        /* Body Styling */
+        body {
+            margin: 20px;
+            font-family: Arial;
+            background-color: white;
+        }
+
+        /* Header Styling */
+        header {
+            background-color: #54352f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 22px;
+        }
+
+        /* Grid Container */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        /* Book Card */
+        .book {
+            background-color: white;
+            border: 1px solid lightgray;
+            border-radius: 8px;
+            box-shadow: 2px 2px 5px gray;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        /* Book Name */
+        .book h3 {
+            background-color: #f4e6d8;
+            padding: 20px;
+            margin: 0;
+        }
+
+        /* Book Price */
+        .book p {
+            padding: 10px;
+            margin: 0;
+        }
+
+        /* Tablet View */
+        @media screen and (max-width: 992px) {
+
+            header {
+                background-color: teal;
+            }
+
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+        /* Mobile View */
+        @media screen and (max-width: 600px) {
+
+            header {
+                background-color: #b00050;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        Online Book Store
+    </header>
+
+    <!-- Book Container -->
+    <div class="container">
+
+        <!-- Book 1 -->
+        <div class="book">
+
+            <h3>Python</h3>
+
+            <p>Rs. 350</p>
+
+        </div>
+
+        <!-- Book 2 -->
+        <div class="book">
+
+            <h3>Java</h3>
+
+            <p>Rs. 420</p>
+
+        </div>
+
+        <!-- Book 3 -->
+        <div class="book">
+
+            <h3>Web Design</h3>
+
+            <p>Rs. 300</p>
+
+        </div>
+
+        <!-- Book 4 -->
+        <div class="book">
+
+            <h3>Databases</h3>
+
+            <p>Rs. 380</p>
+
+        </div>
+
+        <!-- Book 5 -->
+        <div class="book">
+
+            <h3>Networks</h3>
+
+            <p>Rs. 400</p>
+
+        </div>
+
+        <!-- Book 6 -->
+        <div class="book">
+
+            <h3>AI Basics</h3>
+
+            <p>Rs. 450</p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
