@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Website Menu Styles</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        /* Common styling for all menu items */
+        span {
+            width: 100px;
+            height: 20px;
+            padding: 10px;
+            margin: 2px;
+            border: 1px solid white;
+            background-color: #293b91;
+            color: white;
+        }
+
+        /* Block Section */
+        .block-section {
+            background-color: #eeeeff;
+            padding: 15px;
+            border: 1px solid gray;
+            margin-bottom: 10px;
+        }
+
+        .block span {
+            display: block;
+        }
+
+        /* Inline Section */
+        .inline-section {
+            background-color: #eeffee;
+            padding: 15px;
+            border: 1px solid gray;
+            margin-bottom: 10px;
+        }
+
+        .inline span {
+            display: inline;
+        }
+
+        /* Inline-block Section */
+        .inline-block-section {
+            background-color: #ffeeee;
+            padding: 15px;
+            border: 1px solid gray;
+        }
+
+        .inline-block span {
+            display: inline-block;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Website Menu Styles</h1>
+
+    <!-- Block Section -->
+    <div class="block-section">
+
+        <b>display: block</b>
+
+        <div class="block">
+
+            <span>Home</span>
+
+            <span>About</span>
+
+            <span>Contact</span>
+
+        </div>
+
+        <small>Menu items appear one below another.</small>
+
+    </div>
+
+    <!-- Inline Section -->
+    <div class="inline-section">
+
+        <b>display: inline</b>
+
+        <div class="inline">
+
+            <span>Home</span>
+
+            <span>About</span>
+
+            <span>Contact</span>
+
+        </div>
+
+        <p>
+            <small>Items sit in one line. Width and height are ignored.</small>
+        </p>
+
+    </div>
+
+    <!-- Inline-block Section -->
+    <div class="inline-block-section">
+
+        <b>display: inline-block</b>
+
+        <div class="inline-block">
+
+            <span>Home</span>
+
+            <span>About</span>
+
+            <span>Contact</span>
+
+        </div>
+
+        <p>
+            <small>Items sit in one line with equal size.</small>
+        </p>
+
+    </div>
+
+</body>
+
+</html>
