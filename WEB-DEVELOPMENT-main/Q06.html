@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Responsive E-Commerce Navbar</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #f0f4f8;
+        }
+
+        /* Header */
+        header {
+            background-color: #123456;
+            color: white;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Top Navigation */
+        .topbar {
+            background-color: #1b3048;
+            color: white;
+            padding: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .search {
+            padding: 10px;
+            width: 200px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .cart {
+            font-size: 18px;
+        }
+
+        /* Navigation Links */
+        nav {
+            background-color: #245580;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px;
+            gap: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Main Section */
+        .main {
+            background-color: #dceaf5;
+            padding: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .main h1 {
+            color: #17395e;
+            font-size: 35px;
+        }
+
+        .main p {
+            color: #555;
+        }
+
+        .main button {
+            background-color: orange;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .bags {
+            font-size: 60px;
+        }
+
+        /* Responsive Design */
+        @media screen and (max-width: 600px) {
+
+            .topbar {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .main {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .search {
+                width: 80%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        ShopSmart
+    </header>
+
+    <p style="margin-left: 15px;">
+        A responsive online shopping navigation layout.
+    </p>
+
+    <!-- Topbar -->
+    <div class="topbar">
+
+        <div class="logo">
+            🛍 ShopSmart
+        </div>
+
+        <input type="text" class="search"
+        placeholder="Search products...">
+
+        <div class="cart">
+            🛒 Cart | ♡
+        </div>
+
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav>
+
+        <a href="#home">Home</a>
+
+        <a href="#products">Products</a>
+
+        <a href="#categories">Categories</a>
+
+        <a href="#about">About Us</a>
+
+        <a href="#contact">Contact Us</a>
+
+    </nav>
+
+    <!-- Main Section -->
+    <div class="main" id="home">
+
+        <div>
+
+            <h1>
+                Shop Smart.<br>
+                Live Better.
+            </h1>
+
+            <p>Discover products for everyday life.</p>
+
+            <button>Shop Now</button>
+
+        </div>
+
+        <div class="bags">
+            🛍️ 🛍️ 🛍️
+        </div>
+
+    </div>
+
+</body>
+
+</html>
