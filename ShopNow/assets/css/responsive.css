@@ -1,0 +1,60 @@
+/* ========================================
+   ShopEase — Responsive breakpoints
+   ======================================== */
+
+@media (max-width: 900px) {
+    .header-nav {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .hero h1 {
+        font-size: 1.6rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .category-bar ul {
+        gap: 14px;
+        font-size: 0.8rem;
+    }
+
+    .hero {
+        padding: 32px 0;
+    }
+
+    .hero h1 {
+        font-size: 1.35rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .product-info h3 {
+        min-height: 0;
+        font-size: 0.85rem;
+    }
+
+    .product-img img {
+        max-height: 120px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .search-bar {
+        order: 3;
+        width: 100%;
+    }
+
+    .logo-sub {
+        display: none;
+    }
+}

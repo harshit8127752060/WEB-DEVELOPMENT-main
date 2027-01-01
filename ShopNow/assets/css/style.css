@@ -1,0 +1,395 @@
+/* ========================================
+   ShopEase — Amazon-style layout
+   HTML + CSS only (flexbox, grid, media queries)
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+    line-height: 1.4;
+}
+
+a {
+    text-decoration: none;
+    color: #222;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+/* ---------- Header ---------- */
+.amazon-header {
+    background: #131921;
+    color: #fff;
+    padding: 8px 0;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+}
+
+.logo-mark {
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.logo-mark span {
+    color: #ff9900;
+}
+
+.logo-sub {
+    font-size: 0.7rem;
+    color: #bbb;
+}
+
+.search-bar {
+    flex: 1 1 320px;
+    display: flex;
+    min-width: 240px;
+}
+
+.search-bar input {
+    flex: 1 1 auto;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    outline: none;
+}
+
+.search-btn {
+    border: none;
+    background: #ff9900;
+    color: #131921;
+    padding: 0 18px;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.search-btn:hover {
+    background: #f3a83f;
+}
+
+.header-nav {
+    display: flex;
+    gap: 22px;
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.8rem;
+}
+
+.nav-small {
+    font-size: 0.7rem;
+    color: #ddd;
+}
+
+.nav-large {
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.nav-item.cart {
+    color: #ff9900;
+}
+
+.hamburger {
+    display: none;
+    background: none;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 1.4rem;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+/* ---------- Mobile nav ---------- */
+.mobile-nav {
+    display: none;
+}
+
+.mobile-nav.open {
+    display: block;
+    background: #232f3e;
+    padding: 10px 0;
+}
+
+.mobile-links {
+    list-style: none;
+    padding: 0 16px;
+}
+
+.mobile-links li {
+    padding: 8px 0;
+    border-bottom: 1px solid #3a4754;
+}
+
+.mobile-links a {
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+/* ---------- Category bar ---------- */
+.category-bar {
+    background: #232f3e;
+    color: #fff;
+    padding: 10px 0;
+}
+
+.category-bar ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.category-bar a {
+    font-size: 0.85rem;
+    color: #fff;
+}
+
+.category-bar a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+    background: linear-gradient(180deg, #37475a 0%, #4a5c70 100%);
+    color: #fff;
+    padding: 50px 0;
+}
+
+.hero-inner {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1rem;
+    color: #e3e7ec;
+    margin-bottom: 22px;
+}
+
+.btn {
+    background: #ff9900;
+    color: #131921;
+    font-weight: 700;
+    padding: 10px 24px;
+    border-radius: 6px;
+    display: inline-block;
+    font-size: 0.95rem;
+}
+
+.btn:hover {
+    background: #f3a83f;
+}
+
+/* ---------- Products ---------- */
+.products {
+    padding: 34px 0 50px;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    color: #131921;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.product-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transform: translateY(-3px);
+}
+
+.product-img {
+    background: #f2f2f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.product-img img {
+    max-height: 180px;
+    width: 100%;
+    object-fit: contain;
+}
+
+.product-info {
+    padding: 14px 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.product-info h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    min-height: 42px;
+    color: #222;
+}
+
+.rating {
+    font-size: 0.85rem;
+    color: #b3541e;
+}
+
+.rating .muted {
+    color: #555;
+}
+
+.price {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #131921;
+}
+
+.strike {
+    text-decoration: line-through;
+    color: #777;
+    font-size: 0.9rem;
+    margin-left: 6px;
+    font-weight: 400;
+}
+
+.badge {
+    display: inline-block;
+    background: #ffede0;
+    color: #b3541e;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+.add-btn {
+    margin-top: 10px;
+    background: #ff9900;
+    color: #131921;
+    border: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.add-btn:hover {
+    background: #f3a83f;
+}
+
+/* ---------- Offer banner ---------- */
+.offer {
+    background: #e8f5e9;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.offer-inner h3 {
+    color: #2e7d32;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.offer-inner p {
+    color: #3b5142;
+}
+
+/* ---------- Footer ---------- */
+.amazon-footer {
+    background: #131921;
+    color: #bbb;
+    padding: 40px 0 0;
+    margin-top: 0;
+}
+
+.footer-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px;
+    justify-content: space-between;
+}
+
+.footer-col {
+    flex: 1 1 200px;
+}
+
+.footer-col h4 {
+    color: #fff;
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+}
+
+.footer-col ul li a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background: #171d25;
+    text-align: center;
+    padding: 18px 0;
+    font-size: 0.8rem;
+    color: #888;
+}

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon-style Store — Shop Now</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+    <!-- ===== Header ===== -->
+    <header class="amazon-header">
+        <div class="container header-top">
+            <div class="logo">
+                <a href="index.html" class="logo-mark">Shop<span>Now</span></a>
+                <span class="logo-sub">Bharat's store</span>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Search products, brands &amp; categories" aria-label="Search">
+                <button class="search-btn" aria-label="Search">&#128269;</button>
+            </div>
+
+            <nav class="header-nav">
+                <div class="nav-item">
+                    <span class="nav-small">Hello, Sign in</span>
+                    <span class="nav-large">Account &amp; Lists</span>
+                </div>
+                <div class="nav-item">
+                    <span class="nav-small">Return &amp; Orders</span>
+                    <span class="nav-large">Returns</span>
+                </div>
+                <div class="nav-item cart">
+                    <span class="nav-small">Cart</span>
+                    <span class="nav-large">(0)</span>
+                </div>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+        </div>
+
+        <!-- mobile nav -->
+        <nav class="mobile-nav" id="mobileNav">
+            <ul class="mobile-links">
+                <li><a href="#">All</a></li>
+                <li><a href="#">Gift Cards</a></li>
+                <li><a href="#">Mobile</a></li>
+                <li><a href="#">Electronics</a></li>
+                <li><a href="#">Fashion</a></li>
+                <li><a href="#">Best Sellers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== Category bar ===== -->
+    <nav class="category-bar">
+        <div class="container">
+            <ul>
+                <li><a href="#">All Categories</a></li>
+                <li><a href="#">Music</a></li>
+                <li><a href="#">Electronics</a></li>
+                <li><a href="#">Home &amp; Kitchen</a></li>
+                <li><a href="#">Books</a></li>
+                <li><a href="#">Sports</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <div class="hero-text">
+                <h1>Big sale. Everything under one roof.</h1>
+                <p>Limited time offers on electronics, home and fashion. Free delivery on orders above ₹499.</p>
+                <a href="#products" class="btn">Shop now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Product grid ===== -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Today's Deals</h2>
+
+            <div class="product-grid">
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/product1.svg" alt="Wireless earbuds">
+                    </div>
+                    <div class="product-info">
+                        <h3>Wireless Earbuds with Noise Cancelling</h3>
+                        <p class="rating">&#9733; 4.5 <span class="muted">(12,431 ratings)</span></p>
+                        <p class="price">&#8377; 1,299 <span class="strike">&#8377; 2,499</span></p>
+                        <p class="badge">70% off</p>
+                        <button class="add-btn">Add to cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/product2.svg" alt="Smart watch">
+                    </div>
+                    <div class="product-info">
+                        <h3>Smart Watch with AMOLED Display</h3>
+                        <p class="rating">&#9733; 4.2 <span class="muted">(8,205 ratings)</span></p>
+                        <p class="price">&#8377; 3,499 <span class="strike">&#8377; 5,999</span></p>
+                        <p class="badge">42% off</p>
+                        <button class="add-btn">Add to cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/product3.svg" alt="Coffee maker">
+                    </div>
+                    <div class="product-info">
+                        <h3>Automatic Coffee Maker, 500ml</h3>
+                        <p class="rating">&#9733; 4.6 <span class="muted">(3,102 ratings)</span></p>
+                        <p class="price">&#8377; 1,899 <span class="strike">&#8377; 3,199</span></p>
+                        <p class="badge">41% off</p>
+                        <button class="add-btn">Add to cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/product4.svg" alt="Running shoes">
+                    </div>
+                    <div class="product-info">
+                        <h3>Running Shoes, Lightweight Mesh</h3>
+                        <p class="rating">&#9733; 4.0 <span class="muted">(5,998 ratings)</span></p>
+                        <p class="price">&#8377; 2,149 <span class="strike">&#8377; 3,499</span></p>
+                        <p class="badge">39% off</p>
+                        <button class="add-btn">Add to cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/product5.svg" alt="Bluetooth speaker">
+                    </div>
+                    <div class="product-info">
+                        <h3>Portable Bluetooth Speaker, 12h Battery</h3>
+                        <p class="rating">&#9733; 4.3 <span class="muted">(9,004 ratings)</span></p>
+                        <p class="price">&#8377; 999 <span class="strike">&#8377; 1,899</span></p>
+                        <p class="badge">47% off</p>
+                        <button class="add-btn">Add to cart</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-img">
+                        <img src="assets/images/product6.svg" alt="LED bulb pack">
+                    </div>
+                    <div class="product-info">
+                        <h3>LED Bulb Pack of 4, 9W, Energy Efficient</h3>
+                        <p class="rating">&#9733; 4.1 <span class="muted">(2,345 ratings)</span></p>
+                        <p class="price">&#8377; 449 <span class="strike">&#8377; 799</span></p>
+                        <p class="badge">44% off</p>
+                        <button class="add-btn">Add to cart</button>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Offer banner ===== -->
+    <section class="offer">
+        <div class="container offer-inner">
+            <h3>Festive sale is live!</h3>
+            <p>Get an extra 10% off with code <strong>SALE10</strong> at checkout.</p>
+        </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="amazon-footer">
+        <div class="container footer-top">
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Gift Cards</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>More</h4>
+                <ul>
+                    <li><a href="#">Customer Service</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Track Order</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li>ABES ENGG COLLEGE ,Ghaziabad</li>
+                    <li>support@shopNow.in</li>
+                    <li>+91 6388445340</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 ShopNow </p>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('hamburger');
+        const nav = document.getElementById('mobileNav');
+        btn.addEventListener('click', () => nav.classList.toggle('open'));
+    </script>
+</body>
+</html>
